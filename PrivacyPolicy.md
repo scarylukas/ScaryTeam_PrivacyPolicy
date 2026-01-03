@@ -1,5 +1,7 @@
 Privacy Policy – ScaryTeam Software
+
 Effective date: 2025-12-30
+
 1. Introduction
 This Privacy Policy explains how software applications and services developed by ScaryTeam (“we”, “us”) process user information.
 We respect user privacy and design our software to collect only the minimum data necessary for proper operation, in accordance with applicable data-protection laws, including the GDPR.
