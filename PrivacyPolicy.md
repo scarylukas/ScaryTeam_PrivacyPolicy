@@ -1,66 +1,75 @@
-Privacy Policy – “Snake” (ScaryTeam)
-
-Effective date: 2025-09-28
-
-
+Privacy Policy – ScaryTeam Software
+Effective date: 2025-12-30
 1. Introduction
-This Privacy Policy explains how the “Snake” application (the “App”), developed by ScaryTeam (“we”, “us”), processes user information. We care about privacy and design the App to collect only the data necessary for its operation, with respect for privacy principles.
-
+This Privacy Policy explains how software applications and services developed by ScaryTeam (“we”, “us”) process user information.
+We respect user privacy and design our software to collect only the minimum data necessary for proper operation, in accordance with applicable data-protection laws, including the GDPR.
 2. Scope
-This policy applies to the App available on the App Store. The App does not connect to any external servers other than Apple services necessary for the ecosystem to function (e.g., App Store, Game Center, iCloud – if enabled).
-
+This policy applies to all software, applications, tools, and games developed and distributed by ScaryTeam, including but not limited to applications published on the Apple App Store.
+Our software does not operate proprietary backend servers, unless explicitly stated otherwise for a specific product.
+Applications may connect only to platform services required for functionality (e.g. Apple App Store, Game Center, iCloud), if enabled by the user.
 3. What data we process
-- Local data in the App:
-  - Game progress (scores, levels, game settings).
-  - User preferences (e.g., game mode, difficulty level).
-  - This data is stored locally on the device. It may be synchronized with iCloud only if you enable iCloud sync for the App in system settings.
-- Game Center data (optional):
-  - If you sign in to Game Center and use features like leaderboards/achievements, Apple may provide us with information necessary for integration (e.g., nickname, Apple-assigned identifiers, sign-in status). We do not collect passwords or login credentials.
-- App Store data:
-  - We do not collect any user data other than that provided by the App Store/Apple in the standard scope (e.g., anonymized sales data, crash reports and statistics provided by Apple in aggregated form).
-- Diagnostics and logs:
-  - The App does not send its own logs to our servers (we do not operate such servers). If you enable Apple analytics sharing, Apple may provide us with aggregated diagnostic data in accordance with its privacy policy.
-
+a) Local data
+Depending on the application, software may process and store locally on your device:
+application or game progress,
+configuration settings,
+user preferences.
+This data is stored locally on the device and is not transmitted to ScaryTeam servers.
+b) Cloud synchronization (optional)
+If an application supports cloud synchronization (e.g. iCloud) and you enable it:
+data may be synchronized across your devices,
+storage and security are handled entirely by the platform provider (e.g. Apple).
+c) Platform services data
+When using platform features such as Game Center:
+Apple may provide limited information required for integration (e.g. nickname, player identifiers, achievements),
+we do not receive passwords, authentication credentials, or sensitive account data.
+d) App Store & diagnostics
+ScaryTeam may receive aggregated and anonymized statistics provided by platform operators (e.g. downloads, crash reports),
+no personally identifiable information is collected directly by ScaryTeam.
+e) Analytics
+ScaryTeam does not integrate third-party analytics or advertising SDKs.
+If platform analytics are enabled at the system level, data is processed according to the platform provider’s privacy policy.
 4. Purpose of processing
-- To enable the App to function and provide gameplay (saving scores, progress, and settings).
-- Integration with Apple services (Game Center – leaderboards/achievements; App Store – updates/licensing; iCloud – optional data synchronization).
-
-5. Legal bases
-- Performance of a contract/license with the user (GDPR Art. 6(1)(b)) – to the extent necessary to provide the App’s functionality.
-- Legitimate interests (GDPR Art. 6(1)(f)) – improving the App based on aggregated data provided by Apple (if enabled).
-- Consent (GDPR Art. 6(1)(a)) – where you voluntarily enable certain system services (e.g., iCloud, Apple analytics, Game Center).
-
-6. Data storage location and period
-- Local data: stored on your device until you uninstall the App or clear its data.
-- iCloud (if enabled): stored according to iCloud rules and settings associated with your Apple ID.
-- Game Center data: stored by Apple in accordance with its privacy policy.
-
+Data is processed solely to:
+enable proper operation of the software,
+store local progress, preferences, or settings,
+integrate optional platform services (e.g. cloud sync, achievements),
+improve software quality based on aggregated diagnostics (if available).
+5. Legal bases (GDPR)
+Processing is based on:
+Art. 6(1)(b) – performance of a contract/license (providing software functionality),
+Art. 6(1)(f) – legitimate interest in improving software quality (aggregated data only),
+Art. 6(1)(a) – consent, where optional system services are enabled by the user.
+6. Data storage location and retention
+Local data: stored on your device until deleted by the user or application removal,
+Cloud data (if enabled): stored according to the rules of the platform provider (e.g. Apple iCloud),
+Platform service data: stored and managed by the respective platform operator.
+ScaryTeam does not maintain independent databases of user data.
 7. Data sharing
-- We do not share your data with any third parties other than Apple and its services used by the App (App Store, Game Center, iCloud – if enabled).
-- We do not run any of our own backend services or external marketing/analytics integrations.
-
+No data is sold or shared with third parties,
+Data is shared only with platform providers (e.g. Apple) where required for functionality,
+No marketing, profiling, or tracking services are used.
 8. Security
-- We design the App in accordance with Apple platform security best practices.
-- Local data is stored in the app sandbox. For iCloud synchronization, security and encryption are provided by Apple.
-
+Software is designed in accordance with platform security best practices,
+Local data is protected by operating system sandboxing,
+Cloud security and encryption are provided by the platform provider.
 9. User rights (GDPR)
-To the extent provided by law, you may exercise rights to:
-- access, rectify, and delete data (“right to be forgotten”),
-- restrict processing, data portability,
-- object to processing.
-Because we do not operate our own servers or independent databases, you can delete most data yourself by uninstalling the App or clearing its data. For Apple services (Game Center, iCloud), please use your Apple account settings.
-
+Where applicable, users have the right to:
+access, rectify, or delete their data,
+restrict or object to processing,
+data portability.
+Because ScaryTeam does not operate its own data servers:
+most data can be deleted by uninstalling the application or clearing its data,
+platform-related data (e.g. iCloud, Game Center) can be managed via platform account settings.
 10. Children
-The App is intended for a broad audience. We do not collect children’s personal data. When using Game Center, Apple’s child account policies apply.
-
+ScaryTeam software does not knowingly collect personal data from children.
+Where platform services are used, the platform provider’s child-account policies apply.
 11. Changes to this policy
-We may update this policy to reflect changes in the App or legal requirements. The new version will be published with an effective date.
-
+This policy may be updated to reflect legal or technical changes.
+The current version will always include an updated effective date.
 12. Contact
-For privacy matters, contact us at: admin@scaryteam.de
-
-
-This policy does not limit any user rights under applicable law nor does it replace Apple’s privacy policies. When using Apple services (App Store, Game Center, iCloud), the relevant Apple terms and privacy policies apply.
-
-
+For privacy-related inquiries, contact:
+admin@scaryteam.de
+Final note
+This Privacy Policy does not limit any rights granted under applicable law and does not replace platform provider privacy policies.
+When using platform services (e.g. App Store, Game Center, iCloud), their respective terms and privacy policies apply.
   
